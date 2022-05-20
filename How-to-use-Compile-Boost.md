@@ -1,20 +1,21 @@
-# How to use Compile Boost
 
-## 流程
 
-### 0. 选择编译硬件
+# Usage
+
+## 0. Select build hardware
 ![compile1](./assests/compile1.png)
-### 1. 设置编译命令
+## 1. Set compile command
 ![compile2](./assests/compile2.png)
-### 2. 等待结果
+## 2. Waiting for results
 ![compile2](./assests/compile2.png)
-## 注意事项
 
-### Github 加速下载
+# Notes
 
-如果需要Github 加速下载，可以使用内部加速proxy
+## Github accelerated download
 
-例如：
+If your Github needs to increase the download speed, you can use the internal acceleration proxy
+
+E.g：
 ```bash
 git config --global http.proxy 'socks5://pod-proxy-svc:7890'
 ```
