@@ -3,11 +3,11 @@
 # Usage
 
 ## 0. Select build hardware
-![compile1](./assests/compile1.png)
+![compile1](./assets/compile1.png)
 ## 1. Set compile command
-![compile2](./assests/compile2.png)
+![compile2](./assets/compile2.png)
 ## 2. Waiting for results
-![compile3](./assests/compile3.png)
+![compile3](./assets/compile3.png)
 
 # Notes
 

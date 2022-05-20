@@ -1,4 +1,6 @@
-Welcome to the GeekCode.cloud wiki!
+[![GeekCode](./assets/logo.svg)](https://geekcode.cloud)
+
+Welcome to the **GeekCode.Cloud** wiki!
 
 * [Introduction]()
 * [Concepts]()
