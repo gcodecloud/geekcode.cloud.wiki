@@ -7,7 +7,7 @@
 ## 1. Set compile command
 ![compile2](./assests/compile2.png)
 ## 2. Waiting for results
-![compile2](./assests/compile2.png)
+![compile3](./assests/compile3.png)
 
 # Notes
 
