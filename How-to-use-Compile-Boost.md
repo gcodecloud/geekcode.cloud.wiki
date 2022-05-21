@@ -13,7 +13,7 @@
 
 ## Github accelerated download
 
-If your Github needs to increase the download speed, you can use the internal acceleration proxy
+If you need to increase the download speed of Github, you can use the internal network
 
 E.g：
 ```bash
