@@ -17,9 +17,5 @@ If your Github needs to increase the download speed, you can use the internal ac
 
 E.g：
 ```bash
-git config --global http.proxy 'socks5://pod-proxy-svc:7890'
-```
-
-```bash
-export all_proxy=socks5://pod-proxy-svc:7890
+export https_proxy=http://pod-proxy-svc:7890 http_proxy=http://pod-proxy-svc:7890 all_proxy=socks5://pod-proxy-svc:7891
 ```
