@@ -1,7 +1,6 @@
 
-
 # Usage
-
+![compile0](./assets/compile0.png)
 ## 0. Select build hardware
 ![compile1](./assets/compile1.png)
 ## 1. Set compile command
