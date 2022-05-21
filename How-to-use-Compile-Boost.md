@@ -1,4 +1,5 @@
 
+![rocket](./assets/rocket-icon.svg)
 # Usage
 ![compile0](./assets/compile0.png)
 ## 0. Select build hardware
