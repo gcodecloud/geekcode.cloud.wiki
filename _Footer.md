@@ -1,1 +1,1 @@
-© 2022 [GeekCode](https://geekcode.com), Inc.
+© 2022 [GeekCode](https://geekcode.cloud), Inc.
