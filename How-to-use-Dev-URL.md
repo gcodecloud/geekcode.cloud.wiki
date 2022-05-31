@@ -2,6 +2,8 @@
 
 Developers can access the web server under development through the Dev URL. On GeekCode, define the port that listens to the inside of the workspace. GeekCode produces Dev URLs. Developers can use Dev URLs to render pages on the browser, or open up the public network for API joint debugging.
 
+![intro](./assets/devurlintro.png)
+
 # Create Dev URL
 Multiple Dev URLs can be created per workspace.
 
