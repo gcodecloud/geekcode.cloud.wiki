@@ -24,6 +24,10 @@ Access and manage Dev URLs
 ## How to access Dev URL using HTTP address?
 The Dev URL uses the Http protocol, and now Safari and Chrome will forward the Http address to the Https path by default. Automatic forwarding needs to be turned off.
 
+### Safari
+
+Use incognito mode
+
 ### Chrome
 #### 1. Open HSTS settings in net-internals in Chrome
 In a new browser tab, go to chrome://net-internals/#hsts. This is the configuration area for HSTS.
@@ -36,7 +40,4 @@ Scroll down to "Delete domain security policies" and enter the root domain that'
 Then, click the Delete button.
 
 #### 3. Still getting redirected?
-Use incognito mode
-
-### Safari
 Use incognito mode
