@@ -18,6 +18,8 @@ WebAssembly (sometimes abbreviated Wasm) defines a portable binary-code format a
 An NFS is a protocol that lets users on client computers access files on a network, making it a distributed file system.
 ## NAS
 Network-attached storage (NAS) devices store and share data for multiple computers, that can be accessed remotely.
+## Parallel File System
+A parallel file system, also known as a clustered file system, is a type of storage system designed to store data across multiple networked servers and to facilitate high-performance access through simultaneous, coordinated input/output operations (IOPS) between clients and storage nodes.
 ## ARM/X86
 Chip Architecture
 ## Git
