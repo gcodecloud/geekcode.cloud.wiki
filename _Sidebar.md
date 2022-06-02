@@ -1,5 +1,6 @@
 * [Introduction](Introduction)
-* [Concepts](Concepts)
+  * [Concepts](Concepts)
+  * [Parallel File System](parallel-file-system)
 * [Get Started](Get-Started)
 * [FAQ](FAQ)
   * [How to use *Compile Boost*](How-to-use-Compile-Boost)
