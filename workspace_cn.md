@@ -50,4 +50,10 @@
 
 虚拟开发URL，用来映射工作空间空间端口，方便从外部访问。
 
+相关文档：
+* [How to use Dev URL](How-to-use-Dev-URL)
+
 ### 7. 资源使用
+<img width="435" alt="image" src="https://user-images.githubusercontent.com/1196420/172107520-b2fd42b8-863b-4eb8-9e9c-73bc32b21f55.png">
+
+显示工作空间目前使用CPU，内存和磁盘资源的情况。鼠标放上后，显示实时数据。
