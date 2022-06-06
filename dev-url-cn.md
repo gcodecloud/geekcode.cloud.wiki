@@ -1,9 +1,15 @@
+开发过程中需要对外暴露端口，让团队可以访问
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/1196420/172117454-4fd76e68-dfbd-44e9-bb0f-307af9471aad.png">
+
 ### 创建 Dev URL
 每个工作空间可以创建多个 Dev URLs
 
 Dev URL 内可以选择**添加端口**，输入端口的名字和端口，点击**保存**就会生成新的 Dev URL
 
-![Dev URL](./assets/devurl.png)
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/1196420/172117551-12df5a52-0f85-4f49-97b7-3520e46c8efe.png">
+
+
 
 ### 使用 Dev URL
 
