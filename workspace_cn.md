@@ -17,7 +17,7 @@
 
 ### 3. 工作空间信息
 
-<img width="800" alt="image" src="https://user-images.githubusercontent.com/1196420/172105548-aba3121b-01b7-4307-ad6e-b3dc1e8750e9.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/1196420/172118050-f7588157-8d04-464f-b82f-69ea2c16c5ed.png">
 
 * 工作工具名字
 * 运行状态：运行中，启动中，已停止
