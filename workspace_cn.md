@@ -46,7 +46,7 @@
 构建“工作空间”时，后端同步日志
 
 ### 6. Dev URL
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/1196420/172106814-cd621fe1-03a0-43e5-adb0-17d5bf84cd55.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/1196420/172106814-cd621fe1-03a0-43e5-adb0-17d5bf84cd55.png">
 
 虚拟开发URL，用来映射工作空间空间端口，方便从外部访问。
 
@@ -54,6 +54,6 @@
 * [How to use Dev URL](How-to-use-Dev-URL)
 
 ### 7. 资源使用
-<img width="435" alt="image" src="https://user-images.githubusercontent.com/1196420/172107520-b2fd42b8-863b-4eb8-9e9c-73bc32b21f55.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/1196420/172107520-b2fd42b8-863b-4eb8-9e9c-73bc32b21f55.png">
 
 显示工作空间目前使用CPU，内存和磁盘资源的情况。鼠标放上后，显示实时数据。
