@@ -15,14 +15,14 @@ In the collaborative scenario, GeekCode builds a joint debugging environment in 
 GeekCode Cloud innovatively uses cloud-native, microservices, WebAssembly, NAS/NFS, and other protocols to move engineers' development environment to the cloud.
 
 # How to engage with the GeekCode community
-## Github
+### Github
 Technical notes and progress can be found here [Github](https://github.com/gcodecloud)
 
-## Twitter
+### Twitter
 Follow us on [Twitter](https://twitter.com/GeekCodeCloud) for the latest news
 
-## Telegram
+### Telegram
 Join our [Telegram](https://t.me/GeekCodeCloud) group
 
-## Medium
+### Medium
 We regularly publish new articles on [Medium](https://medium.com/@geekcode)
