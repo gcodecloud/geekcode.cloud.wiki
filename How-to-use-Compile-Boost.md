@@ -1,5 +1,6 @@
 # Usage
-![compile0](./assets/compile0.png)
+<img width="600" alt="CompileBoost" src="https://user-images.githubusercontent.com/1196420/172994915-207525e0-5f50-4014-85dd-94597152b9f9.png" />
+
 ## 0. Select build hardware
 ![compile1](./assets/compile1.png)
 ## 1. Set compile command
